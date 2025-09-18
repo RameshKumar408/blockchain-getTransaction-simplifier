@@ -1,0 +1,29 @@
+{
+  "name": "blockchain-gettransaction-simplifier",
+  "version": "1.0.0",
+  "description": "Get a Transaction of Blockchain, Token and Currency Transaction",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RameshKumar408/blockchain-getTransaction-simplifier.git"
+  },
+  "keywords": [
+    "getTransaction",
+    "Evm Chains",
+    "Ton",
+    "Solana"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RameshKumar408/blockchain-getTransaction-simplifier/issues"
+  },
+  "homepage": "https://github.com/RameshKumar408/blockchain-getTransaction-simplifier#readme",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "axios": "^1.12.2"
+  }
+}
